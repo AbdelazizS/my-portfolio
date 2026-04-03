@@ -18,7 +18,7 @@ export function Seo({
   title = DEFAULT_TITLE,
   description = DEFAULT_DESC,
   path = '',
-  image = '/og-image.svg',
+  image = '/about.jpg',
   noIndex = false,
 }) {
   const url = absUrl(path || '/')
@@ -38,6 +38,7 @@ export function Seo({
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={ogImage} />
+      <meta property="og:image:type" content="image/jpeg" />
       <meta property="og:image:alt" content={title} />
 
       <meta name="twitter:card" content="summary_large_image" />

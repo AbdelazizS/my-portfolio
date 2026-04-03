@@ -11,8 +11,8 @@ export const site = {
     github: 'https://github.com/AbdelazizS',
     linkedin: 'https://www.linkedin.com/in/abdelaziz-elrasheed-3b1748257/',
   },
-  portraitUrl:
-    'https://horizons-cdn.hostinger.com/39298be9-360a-47e5-acea-1054c22749bc/473f24eb605fd082d75d35742e7d9d12.jpg',
+  /** Same as /about.jpg (favicon + Open Graph) */
+  portraitUrl: '/about.jpg',
   cvPath: '/CV_Abdelaziz_resume.pdf',
 }
 
