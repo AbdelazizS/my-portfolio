@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "services": "Services",
+    "contact": "Contact",
+    "hireMe": "Hire Me",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "tagline": "Full-stack & mobile developer building scalable web systems with Laravel, React, Vue, and Node.js.",
+    "quickLinks": "Quick links",
+    "servicesTitle": "Services",
+    "newsletterTitle": "Newsletter",
+    "newsletterHint": "Occasional updates on projects and articles.",
+    "emailPlaceholder": "Email",
+    "subscribe": "Subscribe",
+    "subscribing": "Sending…",
+    "subscribeSuccess": "You’re subscribed. Thank you!",
+    "subscribeError": "Something went wrong. Try again later.",
+    "rights": "© {{year}} Abdelaziz Elrasheed. All rights reserved.",
+    "backToTop": "Back to top",
+    "builtWith": "Built with passion & modern tech"
+  },
+  "hero": {
+    "available": "Available for work",
+    "headlineMid": "Specializing as a",
+    "rotating1": "Full Stack Developer",
+    "rotating2": "Mobile Developer",
+    "rotating3": "UI/UX Designer",
+    "bio": "I build scalable web and mobile products with clean architecture, thoughtful UX, and performance that holds up in production.",
+    "viewWork": "View My Work",
+    "contactMe": "Contact Me",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "x": "X",
+    "email": "Email",
+    "techStack": "Core stack"
+  },
+  "trusted": {
+    "title": "Trusted By Innovative Companies",
+    "brands": ["TMR Real Estate", "Union Gate", "TravelEase", "Angez"]
+  },
+  "featured": {
+    "eyebrow": "My Work",
+    "title": "Featured",
+    "titleAccent": "Projects",
+    "subtitle": "Here are some of my recent projects that showcase my skills and creativity",
+    "viewAll": "View All Projects",
+    "viewCase": "Case study"
+  },
+  "servicesHome": {
+    "title": "Services",
+    "subtitle": "End-to-end delivery or focused engagements—structured for clarity and outcomes.",
+    "learnMore": "Learn more",
+    "customPackage": "Custom Package"
+  },
+  "servicesPage": {
+    "title": "Services I",
+    "titleAccent": "Provide",
+    "subtitle": "I offer end-to-end web development solutions tailored to your specific needs",
+    "cta": "Let's Work Together",
+    "ctaBoxTitle": "Ready to Bring Your Idea to Life?",
+    "ctaBoxSubtitle": "Let's collaborate and build something amazing together."
+  },
+  "process": {
+    "eyebrow": "How I work",
+    "title": "Process",
+    "subtitle": "A clear path from idea to shipped product—with room to adapt.",
+    "s1t": "Discovery",
+    "s1d": "Goals, users, constraints, and success metrics.",
+    "s1dur": "~1 week",
+    "s2t": "Planning",
+    "s2d": "Architecture, roadmap, and design alignment.",
+    "s2dur": "~1–2 weeks",
+    "s3t": "Development",
+    "s3d": "Iterative builds, reviews, and QA.",
+    "s3dur": "Ongoing",
+    "s4t": "Launch & Support",
+    "s4d": "Release, monitoring, and iteration.",
+    "s4dur": "Long-term"
+  },
+  "stackHome": {
+    "title": "My Technical Arsenal",
+    "subtitle": "Tools I use daily to ship reliable products.",
+    "expert": "Expert",
+    "advanced": "Advanced",
+    "intermediate": "Intermediate"
+  },
+  "stackPage": {
+    "title": "Stack",
+    "subtitle": "Technologies and tools I reach for most often. Detailed proficiency lives on the homepage arsenal."
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "What clients say about working together.",
+    "prev": "Previous testimonial",
+    "next": "Next testimonial",
+    "statsProjects": "Projects",
+    "statsYears": "Years",
+    "statsClients": "Clients"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Tell me about your project—I'll respond within two business days.",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "availability": "Availability:",
+    "availabilityText": "Booking new projects for Q2.",
+    "name": "Name",
+    "service": "Service",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thanks—your message was sent.",
+    "error": "Could not send. Try email or try again later.",
+    "selectService": "Select…",
+    "svcWeb": "Web app",
+    "svcMobile": "Mobile app",
+    "svcConsulting": "Consulting",
+    "svcOther": "Other",
+    "errName": "Please enter your name.",
+    "errEmail": "Please enter a valid email address.",
+    "errMessage": "Please add a short message.",
+    "pageEyebrow": "Contact",
+    "pageTitle": "Get In",
+    "pageTitleAccent": "Touch",
+    "pageSubtitle": "Have a project in mind? Let's discuss how I can help bring your ideas to life",
+    "infoTitle": "Contact Information",
+    "formTitle": "Send a Message",
+    "subject": "Subject",
+    "promoTitle": "Interested in my work?",
+    "promoDesc": "Check out my portfolio and services to see what I can do for you",
+    "viewPortfolio": "View Portfolio",
+    "viewServicesBtn": "View Services",
+    "attach": "Images (optional)",
+    "attachHint": "PNG or JPG — helps explain bugs or designs. Enable file uploads on your Formspree form."
+  },
+  "about": {
+    "eyebrow": "Get to Know Me",
+    "title": "About Me",
+    "subtitle": "Full Stack Developer passionate about building beautiful, functional, and scalable web applications",
+    "whoTitle": "Who Am I?",
+    "whoRole": "Full Stack Web Developer",
+    "p1open": "I'm ",
+    "p1rest": ", a passionate Full Stack Developer with over 3 years of experience crafting digital solutions that make a difference. My journey in tech began with a simple curiosity about how websites work, which quickly evolved into a deep passion for building things that people use and love.",
+    "p2": "I specialize in creating scalable, high-performance web applications using modern technologies like React, Next.js, Node.js, and TypeScript. I believe in writing clean, maintainable code and creating intuitive user experiences that solve real-world problems.",
+    "p3": "Beyond coding, I'm committed to continuous learning and staying updated with the latest industry trends. I enjoy sharing knowledge with the developer community and contributing to open-source projects whenever possible.",
+    "downloadCv": "Download CV",
+    "journeyTitle": "My Journey",
+    "journeySubtitle": "From curious learner to professional developer—here's how I got here",
+    "j1t": "Education & Foundation",
+    "j1d": "Bachelor's in Computer Science – Graduated with honors. Developed a strong foundation in algorithms, data structures, and software engineering principles that guide my development philosophy.",
+    "j2t": "Professional Journey",
+    "j2d": "3+ years of hands-on experience building web applications. Worked with startups and established companies, delivering scalable solutions using React, Node.js, and modern tech stacks.",
+    "j3t": "Current Focus",
+    "j3d": "Specializing in full-stack development with Next.js, TypeScript, and cloud technologies. Available for freelance projects and full-time opportunities.",
+    "skillsTitle": "Technical Skills",
+    "skillsSubtitle": "Technologies and tools I work with to build exceptional digital experiences",
+    "catFrontend": "Frontend",
+    "catBackend": "Backend",
+    "catDatabase": "Database",
+    "catTools": "Tools",
+    "achYears": "Years Experience",
+    "achProjects": "Projects Completed",
+    "achSatisfaction": "Client Satisfaction",
+    "achCoffee": "Coffee Consumed",
+    "skillsFE": ["React", "Next.js", "TypeScript", "TailwindCSS", "Redux"],
+    "skillsBE": ["Node.js", "Express", "Python", "GraphQL", "REST APIs"],
+    "skillsDB": ["PostgreSQL", "MongoDB", "MySQL", "Prisma", "Firebase"],
+    "skillsTools": ["Git", "Docker", "AWS", "Vercel", "Figma"]
+  },
+  "workPage": {
+    "title": "Featured",
+    "titleAccent": "Projects",
+    "subtitle": "A collection of my best work — real projects that solve real problems",
+    "all": "All",
+    "emptyFilter": "No projects found in this category yet.",
+    "ctaTitle": "Have a Project in Mind?",
+    "ctaSubtitle": "Let's collaborate and bring your idea to life. I'm available for freelance projects and exciting opportunities.",
+    "ctaButton": "Start a Conversation"
+  },
+  "workFilters": {
+    "all": "All",
+    "real_estate": "Real Estate",
+    "business": "Business",
+    "platform": "Platform",
+    "education": "Education",
+    "finance": "Finance",
+    "travel": "Travel",
+    "dashboard": "Dashboard"
+  },
+  "ideas": {
+    "eyebrow": "Who I Am",
+    "title": "Turning Ideas Into Digital Reality",
+    "body": "I'm a passionate Full Stack Developer with 3+ years of experience crafting scalable web applications. I specialize in building clean, performant solutions that help businesses grow and users thrive. From startups to established companies, I've helped bring numerous digital products to life.",
+    "learnMore": "Learn more about me",
+    "s1": "3+",
+    "s1l": "Years Experience",
+    "s2": "15+",
+    "s2l": "Projects Delivered",
+    "s3": "10+",
+    "s3l": "Happy Clients",
+    "s4": "24/7",
+    "s4l": "Support"
+  },
+  "homeCta": {
+    "title": "Ready to Bring Your Idea to Life?",
+    "subtitle": "Let's collaborate and build something amazing together. I'm currently available for freelance work and exciting projects.",
+    "cta": "Let's Work Together",
+    "orEmail": "Or reach me directly at"
+  },
+  "servicesShowcase": {
+    "eyebrow": "What I Do",
+    "title": "Services I",
+    "titleAccent": "Provide",
+    "description": "I offer end-to-end web development solutions tailored to your specific needs",
+    "viewAll": "View All Services"
+  },
+  "projectDetail": {
+    "back": "All projects",
+    "stack": "Tech stack",
+    "highlights": "Highlights",
+    "cta": "Discuss this kind of project"
+  },
+  "a11y": {
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation"
+  },
+  "preloader": {
+    "initializing": "Initializing",
+    "loading": "Loading portfolio"
+  },
+  "projects": {
+    "tmr": {
+      "title": "TMR Real Estate",
+      "category": "Real Estate",
+      "short": "Property search platform with advanced filtering, map integration, and detailed property listings. Built for seamless user experience in finding the perfect property.",
+      "long": "TMR Real Estate needed a property search experience that could handle advanced filters, map-based discovery, and rich listing pages without sacrificing performance. The platform was engineered with Laravel and Vue.js on a MySQL backbone, integrating Google Maps for location intelligence. The result is a faster path from search to qualified leads for the agency team.",
+      "h1": "Advanced search & map integration",
+      "h2": "Performance-focused listing pages",
+      "h3": "Lead-friendly UX for real estate workflows"
+    },
+    "union": {
+      "title": "Union Gate Cleaning",
+      "category": "Business",
+      "short": "Professional cleaning services company website with online booking system, service packages, and team showcase.",
+      "long": "Union Gate required a trustworthy brand presence online with frictionless booking for commercial and residential packages. Built with React, Node.js, MongoDB, and Tailwind CSS, the site combines service clarity with a booking flow that reduces back-and-forth. The team section reinforces credibility for corporate clients.",
+      "h1": "Online booking & service packages",
+      "h2": "Brand-forward corporate layout",
+      "h3": "MongoDB-backed content flexibility"
+    },
+    "angez": {
+      "title": "Angez Freelance Platform",
+      "category": "Platform",
+      "short": "Sudanese freelance marketplace connecting clients with service providers. Features job posting, bidding system, and secure payments.",
+      "long": "Angez connects clients and freelancers in Sudan with job posts, bids, and secure payment flows. Laravel and React power the marketplace logic, with MySQL for relational integrity and Stripe for payments. The product focuses on trust, clear project scopes, and smooth onboarding for both sides.",
+      "h1": "Jobs, bids, and escrow-ready payments",
+      "h2": "Bilingual-ready marketplace patterns",
+      "h3": "Scalable Laravel API architecture"
+    },
+    "quran": {
+      "title": "Quran Memorizing Center",
+      "category": "Education",
+      "short": "Structured Quran learning curriculum with progress tracking, student management, and teacher dashboards.",
+      "long": "An educational center needed structured curricula, progress tracking, and separate views for students and teachers. Vue.js and Laravel deliver responsive dashboards, while MySQL stores progress and enrollment data. Teachers can monitor cohorts; students see clear milestones.",
+      "h1": "Progress tracking per student",
+      "h2": "Teacher & student dashboards",
+      "h3": "Curriculum-driven data model"
+    },
+    "finance": {
+      "title": "Financial Services",
+      "category": "Finance",
+      "short": "International money transfer landing page with currency conversion, transfer tracking, and secure transaction processing.",
+      "long": "A high-trust landing experience for international transfers: currency context, clear CTAs, and space for compliance messaging. Next.js and Node.js with PostgreSQL support reliable content and transactional adjacency. Optimized for clarity and conversion.",
+      "h1": "Conversion-focused landing architecture",
+      "h2": "Currency & transfer storytelling",
+      "h3": "PostgreSQL for reliable transactional data"
+    },
+    "travel": {
+      "title": "Travel Agency",
+      "category": "Travel",
+      "short": "Arabic travel service website with booking features, package tours, and destination guides. Fully localized for Arabic-speaking markets.",
+      "long": "A travel brand serving Arabic-speaking customers needed full localization, package tours, and booking hooks. React and Laravel with MySQL provide flexible content and booking workflows. i18n patterns support RTL content and regional offers.",
+      "h1": "Localized travel content & packages",
+      "h2": "Booking-oriented user flows",
+      "h3": "React + Laravel split for speed of iteration"
+    },
+    "travelease": {
+      "title": "TravelEase Admin Dashboard",
+      "category": "Dashboard",
+      "short": "Comprehensive admin dashboard for travel agency management. Complete control over bookings, users, and analytics with powerful features.",
+      "long": "Operations needed one place to manage bookings, users, and analytics. React, Node.js, MongoDB, and Chart.js deliver filterable tables, role-aware views, and trend charts. Built for daily heavy use by non-technical staff.",
+      "h1": "Bookings & user administration",
+      "h2": "Analytics with Chart.js",
+      "h3": "MongoDB for flexible operational records"
+    }
+  },
+  "serviceCards": {
+    "fe": {
+      "title": "Frontend Development",
+      "desc": "Building responsive, interactive UIs with React, Next.js, and modern frameworks that users love."
+    },
+    "be": {
+      "title": "Backend Architecture",
+      "desc": "Scalable server-side solutions with Node.js, Python, and databases like PostgreSQL and MongoDB."
+    },
+    "ux": {
+      "title": "UI/UX Design",
+      "desc": "Creating beautiful, intuitive interfaces with Tailwind CSS and following best design practices."
+    },
+    "perf": {
+      "title": "Performance Optimization",
+      "desc": "Making your applications lightning fast with code splitting, lazy loading, and optimization techniques."
+    },
+    "webapp": {
+      "title": "Web Applications",
+      "desc": "Full-stack web applications with authentication, real-time features, and seamless user experiences."
+    },
+    "responsive": {
+      "title": "Responsive Design",
+      "desc": "Mobile-first approach ensuring your application looks perfect on every device and screen size."
+    }
+  },
+  "homeServices": {
+    "web": {
+      "title": "Web Applications",
+      "desc": "Full-stack apps with performance, accessibility, and maintainability baked in.",
+      "f1": "Architecture & APIs",
+      "f2": "Design systems",
+      "f3": "CI/CD setup"
+    },
+    "mobile": {
+      "title": "Mobile Apps",
+      "desc": "Cross-platform experiences with native-quality feel and offline support.",
+      "f1": "React Native / Flutter",
+      "f2": "App store release",
+      "f3": "Analytics"
+    },
+    "consult": {
+      "title": "Technical Consulting",
+      "desc": "Code reviews, stack decisions, and team enablement for shipping faster.",
+      "f1": "Audits",
+      "f2": "Mentoring",
+      "f3": "Documentation"
+    }
+  },
+  "testimonialQuotes": {
+    "t1": {
+      "quote": "Abdelaziz built a comprehensive property listing platform with advanced search filters and interactive maps. The site has significantly increased our lead generation and client engagement.",
+      "name": "TMR Real Estate",
+      "project": "Real Estate Agency"
+    },
+    "t2": {
+      "quote": "The corporate website developed for Union Gate perfectly represents our brand. Clean design, fast performance, and easy content management system that our team loves.",
+      "name": "Union Gate",
+      "project": "Corporate Services"
+    },
+    "t3": {
+      "quote": "The portfolio and booking system Abdelaziz created helps me manage client projects seamlessly. Professional design and smooth user experience throughout.",
+      "name": "Angez Platform",
+      "project": "Freelance Services"
+    },
+    "t4": {
+      "quote": "An amazing travel booking platform with real-time availability and secure payments. Our customers love the easy navigation and mobile-friendly design.",
+      "name": "TravelEase",
+      "project": "Travel Agency"
+    }
+  }
+}
