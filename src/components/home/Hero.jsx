@@ -9,11 +9,12 @@ import { buttonVariants } from '@/components/ui/button'
 import { site } from '@/config/site'
 import { prefersReducedMotion } from '@/utils/motionPrefs'
 import { t } from '@/lib/copy'
-import heroPng from '@/assets/hero.png'
 
 gsap.registerPlugin(ScrollTrigger)
 
 const BRAND = '#42c77a'
+/** Blurred hero backdrop — `public/about.jpg` (same as favicon / OG). */
+const HERO_BG_SRC = '/about.jpg'
 
 const HERO_TECH = [
   { name: 'Laravel', src: 'https://cdn.simpleicons.org/laravel/FF2D20' },
@@ -152,7 +153,7 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div className="hero-blur-layer absolute inset-0 will-change-transform">
           <img
-            src={heroPng}
+            src={HERO_BG_SRC}
             alt=""
             width={1200}
             height={1200}
